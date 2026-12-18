@@ -14,4 +14,15 @@ as seen by this somewhat, I also in general like to border on abstract,geometric
 
 Ill  apologize for the schematic wiring, im still quite new.
 I opted for Kmk as it was much easier to edit, OLED is not programmed by the keyboard, as for the future I would like to hot swap xiaos in it so it could be a game, or a keyboard, or something entirely else!
-Keeps the standard 4 key switches, and if this gets approved this will be my first mechanical key-switch experience1
+Keeps the standard 4 key switches, and if this gets approved this will be my first mechanical key-switch experience!
+Oh and my BOM[macro-pad.csv](https://github.com/user-attachments/files/36575649/macro-pad.csv)
+"Id";"Designator";"Footprint";"Quantity";"Designation";"Supplier and ref";
+
+1;"U1";"XIAO-Generic-Hybrid-14P-2.54-21X17.8MM";1;"MOUDLE-SEEEDUINO-XIAO";;;
+
+2;"SW4,SW3,SW2,SW1";"SW_Cherry_MX_1.00u_PCB";4;"SW_Push";;;
+
+3;"J1";"PinHeader_1x04_P2.54mm_Horizontal";1;"Conn_01x04_Pin";;;
+
++ 0.91 inch OLED display for that pin header 
+
